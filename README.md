@@ -1,5 +1,7 @@
 # HUGO.386
 
+> **Archive notice:** This is an archived site, originally built in 2020 and revived in March 2026 using [Claude Code](https://claude.ai/claude-code). It is now live at [100-days.thedataareclean.com](https://100-days.thedataareclean.com).
+
 A blog built using a [Hugo theme](https://themes.gohugo.io/) and [`blogdown`](https://bookdown.org/yihui/blogdown/) package in `R`.
 
 ## Theme
